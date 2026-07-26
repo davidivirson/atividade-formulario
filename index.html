@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição - Peneira de Futebol</title>
+</head>
+<body>
+
+    <h1>Ficha de Inscrição Para a Peneira</h1>  
+
+    <form action="https://webhook.site/f230187b-e204-415f-b8ea-ddb41af8ff3a" method="post">
+
+        <fieldset>
+            <legend>Dados do Atleta</legend>
+
+            <p>
+                <label for="nome">Nome Completo do Jogador:</label><br>
+                <input type="text" id="nome" name="nome_jogador" required maxlength="60">
+            </p>
+
+            <p>
+                <label for="telefone">Telefone de Contato (WhatsApp):</label><br>
+                <input type="tel" id="telefone" name="telefone_contato" required placeholder="(00) 00000-0000">
+            </p>
+
+            <p>
+                <label for="E-mail">E-mail do Atleta</label><br>
+                <input type="email" id="email" name="email_atleta" required placeholder="email@gmail.com">
+            </p>
+
+            <p>
+                <label for="CPF">CPF do Atleta</label><br>
+                <input type="cpf" id="cpf" name="cpf_atleta" required placeholder="000.000.000-00">
+            </p>
+
+            <p>
+                <label for="nascimento">Data de Nascimento:</label><br>
+                <select id="datanascimento" name="data_nascimento" required>
+                    <option value="">-- Sua Data de Nascimento --</option>
+                    <option value="sub_11">Nascidos em (2015) / 
+                    Sub-11</option>
+                    <option value="sub_13">Nascidos em (2013/2012) / Sub-13</option>
+                    <option value="sub_15">Nascidos em (2011) / Sub-15</option>
+                    <option value="sub_17">Nascidos em (2010/2009) / Sub-17</option>
+                    <option value="sub_20">Nascidos em (2008/2007/2006) / Sub-20</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Informações da Inscrição</legend>
+
+            <p>Pé Dominante:</p>
+            <label><input type="radio" name="pe_dominante" value="direito" checked> Direito (Diestro)</label><br>
+            <label><input type="radio" name="pe_dominante" value="esquerdo"> Esquerdo (Canhoto)</label><br>
+            <label><input type="radio" name="pe_dominante" value="ambidestro"> Ambidestro</label>
+
+            <p>
+                <label for="posicao">Posição Principal em Campo:</label><br>
+                <select id="segundaposicao" name="posicao_campo" required>
+                    <option value="">-- Selecione uma posição --</option>
+                    <option value="goleiro">Goleiro</option>
+                    <option value="zagueiro">Zagueiro / Lateral</option>
+                    <option value="meio_campo">Meio-Campo</option>
+                    <option value="atacante">Atacante / Ponta</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="segundaposicao">Segunda Posição em Campo (Opicional):</label><br>
+                <select id="segundaposicao" name="posicao_campo" required>
+                    <option value="">-- Selecione uma posição --</option>
+                    <option value="goleiro">Goleiro</option>
+                    <option value="zagueiro">Zagueiro / Lateral</option>
+                    <option value="meio_campo">Meio-Campo</option>
+                    <option value="atacante">Atacante / Ponta</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="historico">Histórico ou Times Anteriores (Opcional):</label><br>
+                <textarea id="historico" name="historico_jogador" rows="4" cols="40" placeholder="Conte brevemente por onde já jogou..."></textarea>
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Regras da Peneira</legend>
+            <h1>Jogador</h1>
+            <p>
+                <ol>
+                    <li>
+                        O jogador devera vim uniformizado
+                    </li>
+                    <li>
+                        O jogador tem que vim com chuteiras (campo ou society)
+                    </li>
+                    <li>
+                        O jogador devera respeitar as regras Gerais
+                    </li>
+                </ol>
+            </p>
+            <hr>
+            <h1>Gerais</h1>
+            <p>
+                <ol>
+                    <li>
+                        O Atleta devera comparecer uma hora antes do seu jogo
+                    </li>
+                    <li>
+                        O Atleta devera trazer o seu RG/CPF
+                    </li>
+                    <li>
+                        O Atleta devera sempre ter respeito
+                    </li>
+                </ol>
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Horários</legend>
+            <h2>Sub-20</h2>
+            <p>15:00 até 16:00</p>
+            <hr>
+            <h2>Sub-17</h2>
+            <p>16:00 até 17:00</p>
+            <hr>
+            <h2>Sub-15</h2>
+            <p>17:00 até 18:00</p>
+            <hr>
+            <h2>Sub-13</h2>
+            <p>18:00 até 19:00</p>
+            <hr>
+            <h2>Sub-11</h2>
+            <p>19:00 até 20:00</p>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Confirmar Minha Inscrição!">
+
+    </form>
+
+</body>
+</html>
